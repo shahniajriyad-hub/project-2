@@ -1,0 +1,114 @@
+.logo{
+display: flex;
+align-items: center;
+gap: 10px;
+font-family: sans-serif;
+font-size: 30px;
+font-weight: bold;
+color: #6b4423;
+}
+.logo img{
+    height: 40px;
+    width: auto;
+}
+nav{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 5px 20px;
+background: #d8d29a;
+border-bottom: 1px solid #eee;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+
+}
+
+nav a {
+text-decoration: none;
+color: #6b4423;
+
+}
+.menu{
+    display: flex;
+    gap: 20px;
+}
+.cart {
+    display: flex;
+    gap: 12px;
+}
+
+.text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 50px;
+    background: #f0ede6;
+    margin-bottom: 40px;
+}
+
+.text-j {
+max-width: 50%;
+}
+.text-j h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+color: #6b4423;
+font-family: sans-serif;
+}
+
+.text-j p {
+    margin-bottom: 20px;
+    color: #6b4423;
+    font-family: sans-serif;
+}
+
+.Button{
+display: inline-block;
+padding: 10px 20px;
+background: #6b4423;
+color: #fff;
+text-decoration: none;
+border-radius: 5px;
+}
+
+.c-logo{
+    display: flex;
+    justify-content: space-between;
+margin-left: 40px;
+margin-right: 40px;
+}
+
+
+
+
+.seni{
+    display: flex;
+    border: 3px solid #6b4423;
+    padding: 10px 20px;
+}
+.last{
+    display: flex;
+    justify-content: space-between;
+    background:bisque;
+}
+
+.ammu{
+display: flex;
+justify-content: space-between;
+padding: 15px 15px;
+}
+
+
+.ammu ul{
+list-style: none;
+}
+
+.ammu a{
+    text-decoration: none;
+    color: #6b4423;
+    font-weight: bold;
+    font-family: sans-serif;
+}
